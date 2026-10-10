@@ -174,24 +174,6 @@
       "skills": ["GIMP", "Adobe Photoshop"]
     },
     {
-      "category": "awards_and_recognitions",
-      "award_title": "Client appreciation award for automation work using Splunk",
-      "year_of_recognition": 2019,
-      "institution_or_organization": "Tata Consultancy Services"
-    },
-    {
-        "category": "awards_and_recognitions",
-        "award_title": " ‘On the Spot’ award for the Python script to monitor and trigger alerts on critical issues and save SLA breaches.",
-        "year_of_recognition": 2018,
-        "institution_or_organization": "Tata Consultancy Services"
-    },
-    {
-        "category": "awards_and_recognitions",
-        "award_title": "UNSUNG HERO of the Institution",
-        "year_of_recognition": 2018,
-        "institution_or_organization": "Government College of Institution Aurangabad, India"
-    },
-    {
       "category": "positions_of_responsibilities",
       "por": "Co-ordinator",
       "club_group": "Career Development & Placement Cell",
@@ -231,19 +213,38 @@
           "to_year": 2017
     },
     {
-      "category": "extracurricular_activities",
-      "activity": "Designing team member for the International Conference of Agriculture Centric Computation 2023, hosted by IIT Ropar."
+      "category": "achievements_and_activities",
+      "title": "Designing team member, International Conference of Agriculture Centric Computation 2023",
+      "organization": "IIT Ropar",
+      "year": "2023"
     },
     {
-      "category": "extracurricular_activities",
-      "activity": "Represented IIT Ropar at the Inter-IIT Sports Meet 2022 in the Basketball team.<br>IIT Delhi and IIT Roorkee hosted the tournament in December 2023."
+      "category": "achievements_and_activities",
+      "title": "Inter-Year Sports Championship",
+      "organization": "Intra-College tournament hosted by IIT Ropar",
+      "details": ["1st position (2022)", "3rd position (2023)"]
     },
     {
-      "category": "extracurricular_activities",
-      "activity": "Inter-Year Sports Championship (Intra-College tournament hosted by IIT Ropar).<br>1st position  (2022)<br>3rd position (2023)"
+      "category": "achievements_and_activities",
+      "title": "Represented IIT Ropar at the Inter-IIT Sports Meet 2022 in the Basketball team",
+      "details": ["IIT Delhi and IIT Roorkee hosted the tournament in December 2022."]
     },
     {
-      "category": "extracurricular_activities",
-      "activity": "Runner-up, Annual College Table Tennis Tournament (2018) at Government College of Institution Aurangabad, India"
+      "category": "achievements_and_activities",
+      "title": "Client appreciation award for automation work using Splunk",
+      "organization": "Tata Consultancy Services",
+      "year": "2019"
+    },
+    {
+      "category": "achievements_and_activities",
+      "title": "‘On the Spot’ award for the Python script to monitor and trigger alerts on critical issues and save SLA breaches",
+      "organization": "Tata Consultancy Services",
+      "year": "2018"
+    },
+    {
+      "category": "achievements_and_activities",
+      "title": "Runner-up, Annual College Table Tennis Tournament",
+      "organization": "Government College of Institution Aurangabad, India",
+      "year": "2018"
     }
 ]

@@ -367,30 +367,53 @@ function displayProjects(projectsData, containerId) {
   }
 }
 
-function displayExtracurricularActivities(extracurricularActivitiesData, containerId) {
+function displayAchievementsAndActivities(achievementsData, containerId) {
   const container = document.getElementById(containerId); // Re-select inside here
   if (!container) return;
   container.innerHTML = '';
   container.classList.add('text-center','text-gray-800');
 
   let cntr = 0;
-  const dataLen = extracurricularActivitiesData.length;
-  if (extracurricularActivitiesData && extracurricularActivitiesData.length > 0) {
-    extracurricularActivitiesData.forEach(activityItem => {
-      const activity_li = document.createElement('div');
-      activity_li.classList.add('montserrat-regular','text-sm','md:text-md','lg:text-base');
-      activity_li.innerHTML = activityItem.activity;      
-     
+  const dataLen = achievementsData.length;
+  if (achievementsData && achievementsData.length > 0) {
+    achievementsData.forEach(item => {
+      const item_li = document.createElement('div');
+
+      const item_title = document.createElement('p');
+      item_title.classList.add('montserrat-regular','text-sm','md:text-md','lg:text-base');
+      item_title.textContent = item.title;
+      item_li.appendChild(item_title);
+
+      if (item.organization) {
+        const item_org = document.createElement('p');
+        item_org.classList.add('montserrat-light','text-sm','md:text-md','lg:text-base');
+        item_org.textContent = item.organization;
+        item_li.appendChild(item_org);
+      }
+
+      (item.details || []).forEach(detail => {
+        const item_detail = document.createElement('p');
+        item_detail.classList.add('montserrat-light','text-sm','md:text-md','lg:text-base');
+        item_detail.textContent = detail;
+        item_li.appendChild(item_detail);
+      });
+
+      if (item.year) {
+        const item_year = document.createElement('p');
+        item_year.classList.add('montserrat-extralight','text-sm','md:text-md','lg:text-base');
+        item_year.textContent = item.year;
+        item_li.appendChild(item_year);
+      }
+
       const bottomSeparator = document.createElement('hr');
       bottomSeparator.classList.add('w-[10%]','mx-auto','my-[4%]','opacity-70','border-gray-400');
-      
-      container.appendChild(activity_li);
+
+      container.appendChild(item_li);
       if(cntr < dataLen-1) { container.appendChild(bottomSeparator); }
       cntr++;
-    
     });
   } else {
-    container.textContent = 'No extracurriular activity data available.';
+    container.textContent = 'No achievements or activities data available.';
   }
 }
 
@@ -539,45 +562,6 @@ function displayCertificates(certificatesData, containerId) {
   }
 }
 
-function displayAwards(awardsData, containerId) {
-  const container = document.getElementById(containerId);
-  if (!container) return;
-  container.innerHTML = '';
-  container.classList.add('text-center','text-gray-800');
-
-  let cntr = 0;
-  const awardsDataLen = awardsData.length;
-  if (awardsData && awardsData.length > 0) {
-    awardsData.forEach(awardItem => {
-      const award_li = document.createElement('div');
-
-      const award_title = document.createElement('p');
-      award_title.classList.add('montserrat-regular','text-sm','md:text-md','lg:text-base');
-      award_title.textContent = awardItem.award_title;
-
-      const award_org = document.createElement('p');
-      award_org.classList.add('montserrat-light','text-sm','md:text-md','lg:text-base');
-      award_org.textContent = awardItem.institution_or_organization;
-
-      const award_year = document.createElement('p');
-      award_year.classList.add('montserrat-extralight','text-sm','md:text-md','lg:text-base');
-      award_year.textContent = awardItem.year_of_recognition;
-
-      const bottomSeparator = document.createElement('hr');
-      bottomSeparator.classList.add('w-[10%]','mx-auto','my-[4%]','opacity-70','border-gray-400');
-
-      award_li.appendChild(award_title);
-      award_li.appendChild(award_org);
-      award_li.appendChild(award_year);
-      if (cntr < awardsDataLen - 1) { award_li.appendChild(bottomSeparator); }
-      cntr++;
-      container.appendChild(award_li);
-    });
-  } else {
-    container.textContent = 'No awards data available.';
-  }
-}
-
 // ------------ End of helper functions for my data --------------------------
 
 // ======================= DOMContentLoaded Listener ============================
@@ -626,8 +610,7 @@ async function initializeMyInfoContent() {
     fetchAndDisplayCards('technical_skills', 'skills-container', displaySkills),
     //fetchAndDisplayCards('publication', 'publication-container', displayPublication),
     fetchAndDisplayCards('certificates', 'certificates-container', displayCertificates),
-    fetchAndDisplayCards('extracurricular_activities', 'extracurricular-container', displayExtracurricularActivities),
-    fetchAndDisplayCards('positions_of_responsibilities', 'por-container', displayPOR),
-    fetchAndDisplayCards('awards_and_recognitions', 'awards-container', displayAwards)
+    fetchAndDisplayCards('achievements_and_activities', 'achievements-container', displayAchievementsAndActivities),
+    fetchAndDisplayCards('positions_of_responsibilities', 'por-container', displayPOR)
   ]);
 }
