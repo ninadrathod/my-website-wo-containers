@@ -110,8 +110,8 @@
       "project_title": "The Local Studio",
       "type": "Independent",
       "course_or_domain": "Domain: Image Processing & Full-stack",
-      "project_description": "The Local Studio is a local-first image editor that applies JSON-defined filter presets to uploaded photos—entirely on your machine, with no hosted cloud app. Users browse a searchable preset gallery with before/after previews, upload an image, and a FastAPI backend runs an ordered filter pipeline (including subject extraction via rembg) to return an edited PNG. Preset metadata lives in SQLite, while filter steps are versioned JSON under the presets catalog. One-command setup/run scripts, a GitHub Pages pitch site, and service-function unit tests keep the project easy to fork and run locally.",
-      "link": "https://local-studio.meverse.in/"
+      "project_description": "The Local Studio is a local-first photo studio that applies JSON-defined presets to uploaded photos—entirely on your machine, with no cloud calls or hosted version. Users search a preset gallery with before/after previews, upload a photo, and a FastAPI backend runs a layered recipe that combines on-device AI (rembg subject extraction, Real-ESRGAN 4K upscaling), classic image processing and drawn illustration to return a full-resolution edit. Preset metadata lives in SQLite, while recipes are versioned JSON. A single Docker Compose command, a GitHub Pages pitch site, and service-layer unit tests keep the project easy to clone and run locally.",
+      "link": "https://the-local-studio.meverse.in/"
     },
     {
       "category": "projects",
