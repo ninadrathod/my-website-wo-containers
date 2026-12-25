@@ -110,7 +110,7 @@
       "project_title": "Applikeep",
       "type": "Independent",
       "course_or_domain": "Domain: AI & Career Productivity",
-      "project_description": "Every application, tailored and tracked. Applikeep takes the grind out of job hunting: fill in your career profile once, add a job description, and get a CV and cover letter written for that exact role, not a one-size-fits-all template. Want something changed? Just ask, and refine it section by section until it sounds like you. Every CV, cover letter, and job description stays neatly organized by application, while a single view shows where each one stands, complete with status and notes. Less time formatting and searching through folders, more time preparing for the interview. Now in beta.",
+      "project_description": "Every application, tailored and tracked. Applikeep takes the grind out of job hunting: fill in your career profile once, add a job description, and get a CV and cover letter written for that exact role, not a one-size-fits-all template. Want something changed? Just ask, and refine it section by section until it sounds like you. Every CV, cover letter, and job description stays neatly organized by application, while a single view shows where each one stands, complete with status and notes. Less time formatting and searching through folders, more time preparing for the interview. Now in beta. Built with Python, FastAPI, PostgreSQL, JavaScript, and Docker.",
       "link": "https://applikeep.com/"
     },
     {
